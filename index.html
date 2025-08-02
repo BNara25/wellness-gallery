@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wellness Gallery</title>
+    <link rel="stylesheet" href="gallery.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="initializeGallery()">
+    <h1>Wellness Gallery</h1>
+    <p>Hover over an image or use the Tab key to focus on a thumbnail. The large display above will show the image and its description. Use Shift+Tab to go back. This gallery is accessible by mouse and keyboard.</p>
+    <div id="image">
+        Hover over or focus on an image below to display here.
+    </div>
+    <div id="thumbnails">
+        <img class="preview" src="cooking-wellness.jpg" alt="Woman slicing fruit in the kitchen" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+        <img class="preview" src="self-care-quote.jpg" alt="Board saying Self Care Isn’t Selfish" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+        <img class="preview" src="spa-relaxation.jpg" alt="Woman relaxing at a spa" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+        <img class="preview" src="balanced-stones.jpg" alt="Stack of smooth stones by the ocean" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+        <img class="preview" src="travel-joy.jpg" alt="Woman sitting on a boat enjoying nature" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+        <img class="preview" src="victory-morning.jpg" alt="Woman raising arms at sunrise" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" onblur="unDo()" tabindex="0">
+    </div>
+</body>
+</html>
